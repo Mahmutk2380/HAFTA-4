@@ -1,0 +1,38 @@
+create database Loan;
+go
+use Loan;
+go
+create table Loan_contract(
+contract_id int,
+data_contract_starts nchar,
+data_contract_ends nchar,
+Interest_rate nchar,
+Loan_amount nchar,
+Loan_payment_amount_due nchar,
+Loan_payment_frequency nchar,
+Loan_payment_due_date nchar);
+
+create table customer(
+customer_number int,
+customer_name nchar,
+adres nchar);
+
+create table collector(
+collector_ıd int,
+collector_name nchar);
+
+create table payment_type(
+payment_type_code int,
+payment_type_description nchar);
+
+use loan 
+go
+alter table payment
+add remarks varchar(10);
+use Loan
+
+
+go 
+alter table payment
+add contract_ıd int, payment_type_code int;
+
